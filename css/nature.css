@@ -1,0 +1,19 @@
+/* Landscapes. Still drawings: nothing here loops, so scrolling stays smooth. */
+.field-top,.ob-side,.hero,.thumb{isolation:isolate}.scene{position:absolute;inset:0;z-index:-1;overflow:hidden}.scene svg{position:absolute;left:0;width:100%}.sky{top:0}.land{bottom:0;height:auto;aspect-ratio:400/260}
+.field-top{position:relative}
+.l1{fill:color-mix(in oklab,var(--field) 72%,var(--ring))}.l2{fill:color-mix(in oklab,var(--field) 40%,var(--ring))}.l3{fill:var(--ring)}.l4{fill:color-mix(in oklab,var(--ring) 84%,var(--ff))}
+.line{fill:none;stroke:color-mix(in oklab,var(--field) 34%,var(--ring));stroke-width:2}.l2+.line{stroke:color-mix(in oklab,var(--field) 80%,var(--ring))}.glint{fill:none;stroke:color-mix(in oklab,var(--ring) 68%,var(--ff));stroke-width:2;stroke-linecap:round}.snow{fill:color-mix(in oklab,var(--ring) 60%,var(--of2))}.mist{fill:color-mix(in oklab,var(--ring) 70%,var(--of2));opacity:.16}
+.lamp{fill:var(--glow)}.disc{fill:color-mix(in oklab,var(--ring) 62%,var(--glow))}.star{fill:var(--of);opacity:.4}.berry{fill:color-mix(in oklab,var(--ring) 45%,var(--fp))}[data-skin=blueberry] .berry{fill:color-mix(in oklab,var(--ring) 55%,var(--fs))}[data-skin=blueberry] .land{mask-image:linear-gradient(transparent,#000 40%)}[data-skin=rowan] .berry,[data-skin=espresso] .berry{fill:color-mix(in oklab,var(--ring) 42%,var(--fm))}
+.stem{fill:none;stroke:color-mix(in oklab,var(--ring) 78%,var(--of));stroke-width:1.6}.blade{fill:none;stroke:color-mix(in oklab,var(--ring) 92%,var(--of));stroke-width:1.7;stroke-linecap:round}.bloom{fill:light-dark(#fdfdf3,#aeb588)}
+.pond{fill:var(--ff);opacity:.2;transition:transform .8s var(--ease)}
+.shore{display:none}
+@media(max-width:899px){.shore{display:block;position:absolute;left:0;right:0;bottom:calc(100% - 1px);width:100%;height:20px}.shore .s2{fill:var(--bg)}.shore .s1{fill:color-mix(in oklab,var(--ring) 62%,var(--ff))}.log{border-radius:0;margin-top:0;max-width:none;padding-top:14px}.log>*:not(.shore){max-width:584px;margin-inline:auto}.field-top{padding-bottom:46px}}
+@media(min-width:900px){.field-top{position:sticky}}
+/* River stones */
+.cat{border-radius:46% 54% 57% 43%/55% 45% 55% 45%!important}.fr:nth-child(3n) .cat,.row:nth-child(3n) .cat,tr:nth-child(3n) .cat{border-radius:57% 43% 46% 54%/46% 56% 44% 54%!important}
+.leaves{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}.leaves svg{position:absolute;top:0;fill:none}
+.ob-side{position:relative;overflow:hidden}
+/* Theme pictures in the picker */
+.skins{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))!important}.skins button{padding:6px 6px 9px!important}
+.thumb{position:relative;display:block;width:100%;aspect-ratio:1.5;border-radius:16px;overflow:hidden;background:var(--field)}.thumb .ringlet{position:absolute;left:50%;top:44%;width:44px!important;height:44px!important;transform:translate(-50%,-50%)!important}.skins [aria-pressed=true] .thumb{outline:3px solid var(--act);outline-offset:2px}
+[data-calm] *,[data-calm] *::before,[data-calm] *::after{animation:none!important;transition:none!important}
